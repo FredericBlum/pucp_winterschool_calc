@@ -1,0 +1,20 @@
+.DS_Store
+.Rproj.user
+concepticon/
+lexibank-analysed/
+crossandean/
+*.log
+*calc.sqlite3
+
+# Latex files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
